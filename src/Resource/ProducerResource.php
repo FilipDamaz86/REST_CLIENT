@@ -12,9 +12,11 @@ use Rekrutacja\RestClient\Model\Producer;
  */
 class ProducerResource extends AbstractResource
 {
+    private const RESOURCE_PATH = '/shop_api/v1/producers';
+
     protected function getResourcePath(): string
     {
-        return '/shop_api/v1/producers';
+        return self::RESOURCE_PATH;
     }
 
     /**
