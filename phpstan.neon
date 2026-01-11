@@ -1,0 +1,10 @@
+parameters:
+    level: 5
+    paths:
+        - src
+        - tests
+    excludePaths:
+        - tests/*/Test*.php
+    ignoreErrors:
+        - '#Constructor of class .* has an unused parameter#'
+
